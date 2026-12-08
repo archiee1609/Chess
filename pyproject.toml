@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chess3d"
+version = "1.0.0"
+description = "Interactive 3D Chess game in Python with ModernGL shadows, Staunton pieces, and Alpha-Beta AI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pygame-ce>=2.5.0",
+    "moderngl>=5.10.0",
+    "chess>=1.10.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
